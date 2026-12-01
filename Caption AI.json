@@ -1,7 +1,7 @@
 {
   "appName": "YouCam Perfect Premium",
   "version": "6.22.3",
-  "forceUpdate": true,
+  "forceUpdate": false,
   "updateUrl": "https://thevishzen.blogspot.com/?m=1",
   "btnUpdateText": "UPDATE NOW",
   "btnExitText": "EXIT",
