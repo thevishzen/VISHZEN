@@ -1,7 +1,7 @@
 {
   "appName": "com.amanotes.beathopper",
   "version": "8.21.0",
-  "forceUpdate": true,
+  "forceUpdate": false,
   "updateUrl": "https://thevishzen.blogspot.com/?m=1",
   "btnUpdateText": "UPDATE NOW",
   "btnExitText": "EXIT",
