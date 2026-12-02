@@ -1,7 +1,7 @@
 {
   "appName": "Tiles Hop",
   "version": "8.21.0",
-  "forceUpdate": false,
+  "forceUpdate": true,
   "updateUrl": "https://thevishzen.blogspot.com/?m=1",
   "btnUpdateText": "UPDATE NOW",
   "btnExitText": "EXIT",
