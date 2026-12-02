@@ -1,0 +1,12 @@
+{
+  "appName": "SnapEdit Premium",
+  "version": "7.9",
+  "forceUpdate": true,
+  "updateUrl": "https://thevishzen.blogspot.com/?m=1",
+  "btnUpdateText": "UPDATE NOW",
+  "btnExitText": "EXIT",
+ "changelog": [
+ "New Update Available",
+ "Go download fast"
+ ]
+}
