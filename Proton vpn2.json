@@ -1,0 +1,13 @@
+{
+  "appName": "ch.protonvpn.android",
+  "version": "5.22.3.0",
+  "forceUpdate": true,
+  "updateUrl": "https://thevishzen.blogspot.com/?m=1",
+  "btnUpdateText": "UPDATE NOW",
+  "btnExitText": "EXIT",
+ "changelog": [
+ "A New Version Is Now Available!.",
+ "Please download the latest version first.",
+"Enjoy & Love 💞 You Every 1"
+ ]
+}
