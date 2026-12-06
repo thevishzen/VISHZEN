@@ -1,7 +1,7 @@
 {
   "appName": "Xtreme Drift 2",
   "version": "3.5",
-  "forceUpdate": true,
+  "forceUpdate": false,
   "updateUrl": "https://thevishzen.blogspot.com/?m=1",
   "btnUpdateText": "UPDATE NOW",
   "btnExitText": "EXIT",
