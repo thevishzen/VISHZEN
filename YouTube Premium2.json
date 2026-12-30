@@ -1,7 +1,7 @@
 {
   "appName": "YouTube Premium",
   "version": "21.51.371",
-  "forceUpdate": false,
+  "forceUpdate": true,
   "updateUrl": "https://thevishzen.blogspot.com/?m=1",
   "btnUpdateText": "UPDATE NOW",
   "btnExitText": "EXIT",
